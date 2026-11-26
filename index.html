@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Islamic Parenting Courses for Muslim Parents | Raising Pious Children</title>
+<meta name="description" content="Islamic parenting courses for every stage, from choosing a spouse to the teenage years, with 1-on-1 sessions with an imam who has counseled parents and youth for 25 years.">
+<link rel="canonical" href="https://islamicparenting.ca/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://islamicparenting.ca/">
+<meta property="og:title" content="Islamic Parenting: Raising Pious Children">
+<meta property="og:description" content="Courses for every stage of raising Muslim children, plus 1-on-1 time with the imam.">
+<meta property="og:image" content="https://islamicparenting.ca/img/tree-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Raising Pious Children","url":"https://islamicparenting.ca/","description":"Islamic parenting courses and 1-on-1 guidance for Muslim parents in Canada, the United States and the UK.","areaServed":["CA","US","GB"]}
+</script>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)} body{margin:0} img{max-width:100%} [hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700&family=Amiri:wght@400;700&display=swap">
+<style>
+/* Layout: one vertical vine from seed to fruit; each stage of life is a node on it. Rationale panel docks on the right. */
+:root{
+  --bg:#EEF2E7; --surface:#F9FBF5; --ink:#1D2A1E; --muted:#56664F; --leaf:#3D6B37; --deep:#22391F;
+  --gold:#A8781F; --line:#CFD9C3; --onDeep:#EEF4E6; --sugg:#7A8873;
+  --display:"Marcellus", "Palatino Linotype", Georgia, serif;
+  --body:"Mulish", "Segoe UI", system-ui, sans-serif;
+  --arabic:"Amiri", "Traditional Arabic", serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#111811; --surface:#182118; --ink:#E4ECDD; --muted:#9DB094; --leaf:#8CBB78; --deep:#0B120B;
+  --gold:#D8AE57; --line:#2A3828; --onDeep:#E4ECDD; --sugg:#7F8F78; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111811; --surface:#182118; --ink:#E4ECDD; --muted:#9DB094; --leaf:#8CBB78; --deep:#0B120B;
+  --gold:#D8AE57; --line:#2A3828; --onDeep:#E4ECDD; --sugg:#7F8F78; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg); color:var(--ink); font:16px/1.65 var(--body)}
+a{color:var(--leaf)}
+.wrap{max-width:1080px; margin:0 auto; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display); font-weight:400; text-wrap:balance; line-height:1.15; margin:0}
+.eyebrow{font-size:.75rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:700}
+button,.btn{font:600 .95rem var(--body); border-radius:999px; padding:.7rem 1.3rem; border:1.5px solid var(--leaf); cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; gap:.5rem}
+.btn-solid{background:var(--leaf); color:var(--surface)}
+.btn-ghost{background:transparent; color:var(--leaf)}
+:focus-visible{outline:3px solid var(--gold); outline-offset:2px}
+
+/* shell with rationale panel */
+.shell{display:grid; grid-template-columns:minmax(0,1fr)}
+@media (min-width:1180px){ .shell.open{grid-template-columns:minmax(0,1fr) 360px} }
+.why{display:none; background:var(--surface); border-left:1px solid var(--line); font-size:.92rem}
+.shell.open .why{display:block}
+.why-inner{position:sticky; top:0; max-height:100vh; overflow:auto; padding:1.5rem 1.4rem 2rem}
+@media (max-width:1179px){
+  .shell.open .why{position:fixed; inset:auto 0 0 0; max-height:78vh; overflow:auto; z-index:20; border-left:0; border-top:2px solid var(--leaf); box-shadow:0 -12px 40px rgba(0,0,0,.25); padding-bottom:env(safe-area-inset-bottom,0px)}
+  .why-inner{position:static; max-height:none; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px))}
+}
+.why h2{font-size:1.5rem; margin:.3rem 0 1rem}
+.why dl{margin:0; display:grid; gap:1rem}
+.why dt{font-weight:700; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.why dd{margin:.2rem 0 0}
+.why .close{float:right; padding:.35rem .8rem; font-size:.8rem}
+.strip{background:var(--deep); color:var(--onDeep); font-size:.85rem}
+.strip .wrap{display:flex; justify-content:space-between; align-items:center; gap:1rem; padding-block:.55rem; flex-wrap:wrap}
+.strip button{border-color:var(--onDeep); color:var(--onDeep); background:transparent; padding:.35rem .9rem; font-size:.82rem}
+
+/* header */
+header .wrap{display:flex; justify-content:space-between; align-items:center; padding-block:1.1rem; gap:1rem; flex-wrap:wrap}
+.brand{display:flex; align-items:center; gap:.6rem; font-family:var(--display); font-size:1.3rem; color:var(--ink); text-decoration:none}
+nav{display:flex; gap:1.3rem; flex-wrap:wrap; font-weight:600; font-size:.92rem}
+nav a{color:var(--muted); text-decoration:none}
+nav a:hover{color:var(--leaf)}
+
+/* hero: photo of a single tree, darkened on the left for the verse (same in both themes) */
+:root{ --photoInk:#F4F7EE; --photoSoft:#D3DEC6; --ayahInk:#EBD9A3 }
+.hero{position:relative; background:#1C2A18 url("img/tree-hero.jpg") 68% 45% / cover no-repeat; color:var(--photoInk); overflow:hidden}
+.hero::before{content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(10,20,10,.9) 0%, rgba(10,20,10,.78) 42%, rgba(10,20,10,.25) 72%, rgba(10,20,10,.05) 100%)}
+@media (max-width:820px){ .hero::before{background:linear-gradient(180deg, rgba(10,20,10,.8), rgba(10,20,10,.5))} }
+.hero .wrap{position:relative; padding-block:4.5rem 5rem}
+.hero .inner{max-width:620px}
+.ayah{font-family:var(--arabic); font-size:clamp(1.55rem,3.2vw,2.1rem); color:var(--ayahInk); direction:rtl; text-align:right; line-height:2; margin:0}
+.ayah-tr{font-size:.95rem; color:var(--photoSoft); margin:.4rem 0 2.2rem; line-height:1.55}
+.ayah-tr cite{display:block; font-style:normal; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ayahInk); margin-top:.35rem}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem); color:var(--photoInk)}
+.hero p.lead{font-size:1.12rem; color:var(--photoSoft); max-width:34em; margin:1.2rem 0 1.8rem}
+.cta{display:flex; gap:.8rem; flex-wrap:wrap}
+.hero .btn-ghost{color:var(--photoInk); border-color:var(--photoInk)}
+.hero .btn-solid{background:var(--ayahInk); border-color:var(--ayahInk); color:#1C2A18}
+.credit{position:absolute; right:max(12px,env(safe-area-inset-right,0px)); bottom:8px; font-size:.7rem; color:var(--photoSoft); opacity:.75}
+
+/* letter */
+.letter{background:var(--surface); border-block:1px solid var(--line)}
+.letter .wrap{display:grid; grid-template-columns:minmax(0,260px) minmax(0,1fr); gap:2.5rem; padding-block:3.5rem}
+@media (max-width:820px){ .letter .wrap{grid-template-columns:minmax(0,1fr); gap:1rem} }
+.letter h2{font-size:2rem; margin-top:.5rem}
+.letter .side p{color:var(--muted); font-size:.95rem}
+.letter .body{max-width:40em}
+.letter .body p{margin:0 0 1em}
+.letter .body p:first-child{font-family:var(--display); font-size:1.4rem; line-height:1.35; color:var(--leaf)}
+.letter details summary{cursor:pointer; font-weight:700; color:var(--leaf); list-style:none}
+.letter details summary::before{content:"+ "}
+.letter details[open] summary{display:none}
+.sig{font-family:var(--display); font-size:1.15rem}
+
+/* path */
+.path .wrap{padding-block:4rem}
+.path-head{max-width:40em; margin-bottom:2.5rem}
+.path-head h2{font-size:clamp(1.8rem,3.6vw,2.6rem); margin:.4rem 0 .6rem}
+.path-head p{color:var(--muted); margin:0}
+.stages{position:relative; list-style:none; margin:0; padding:0; display:grid; gap:2.2rem}
+.stages::before{content:""; position:absolute; left:31px; top:10px; bottom:10px; width:3px; border-radius:3px; background:linear-gradient(var(--gold), var(--leaf) 30%, var(--leaf))}
+.stage{display:grid; grid-template-columns:64px minmax(0,1fr); gap:1.2rem; position:relative}
+.node{width:64px; height:64px; border-radius:50%; background:var(--surface); border:3px solid var(--leaf); display:grid; place-items:center; position:relative; z-index:1}
+.stage.sugg .node{border-style:dashed; border-color:var(--sugg)}
+.node svg{width:42px; height:42px}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:1.4rem 1.5rem}
+.stage.sugg .card{border-style:dashed}
+.card .when{font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:var(--gold)}
+.card h3{font-size:1.55rem; margin:.25rem 0 .9rem}
+.card h4{font-size:.92rem; margin:1.1rem 0 .4rem; color:var(--leaf)}
+.card ul{margin:0; padding-left:1.15rem}
+.card li{margin:.25rem 0}
+.card li ul{margin-top:.3rem}
+.card li::marker{color:var(--leaf)}
+.tag{display:inline-block; font-size:.75rem; font-weight:700; padding:.15rem .6rem; border-radius:999px; border:1px dashed var(--sugg); color:var(--sugg); margin-left:.4rem; vertical-align:middle; letter-spacing:.02em}
+.buy{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.8rem; margin-top:1.3rem; padding-top:1rem; border-top:1px solid var(--line)}
+.buy .meta{font-size:.88rem; color:var(--muted)}
+.buy .price{font-family:var(--display); font-size:1.4rem; color:var(--ink); margin-right:.6rem}
+.buy button{padding:.5rem 1.1rem}
+
+/* questions */
+.qs{background:var(--deep); color:var(--onDeep)}
+.qs .wrap{padding-block:4rem}
+.qs h2{font-size:clamp(1.8rem,3.6vw,2.6rem); margin:.4rem 0 .5rem}
+.qs .sub{opacity:.8; max-width:40em; margin:0 0 2rem}
+.qs ul{list-style:none; padding:0; margin:0; columns:3 260px; column-gap:2rem}
+.qs li{break-inside:avoid; padding:.55rem 0 .55rem 1.6rem; border-bottom:1px solid rgba(255,255,255,.12); position:relative; font-size:.95rem}
+.qs li::before{content:""; position:absolute; left:0; top:.95rem; width:10px; height:14px; border-radius:0 10px; background:var(--gold); transform:rotate(-20deg)}
+.qs .soon{display:block; font-size:.75rem; opacity:.6}
+
+/* book: two ways in, then a 3-step booker (time, pay, speak) */
+.book{background:var(--surface); border-top:1px solid var(--line)}
+.book .wrap{padding-block:4rem}
+.book h2{font-size:clamp(1.8rem,3.6vw,2.6rem); margin:.4rem 0 .6rem}
+.book .sub{color:var(--muted); max-width:40em; margin:0 0 2rem}
+.options{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem; margin-bottom:2.5rem}
+@media (max-width:820px){ .options{grid-template-columns:minmax(0,1fr)} }
+.opt{border:1px solid var(--line); border-radius:18px; padding:1.5rem; background:var(--bg); display:flex; flex-direction:column; gap:.7rem}
+.opt.main{border:2px solid var(--leaf)}
+.opt h3{font-size:1.55rem}
+.opt ul{margin:0; padding-left:1.1rem; color:var(--muted)}
+.opt li{margin:.2rem 0}
+.opt .big{font-family:var(--display); font-size:1.8rem; line-height:1}
+.opt .big small{font:600 .85rem var(--body); color:var(--muted)}
+.opt .btn{align-self:flex-start; margin-top:auto}
+.idea{display:inline-block; font-size:.72rem; font-weight:700; color:var(--gold); border:1px dashed var(--gold); border-radius:999px; padding:.05rem .5rem; margin-left:.3rem; white-space:nowrap; vertical-align:middle}
+.booker{border:1px solid var(--line); border-radius:20px; background:var(--bg); overflow:hidden}
+.bsteps{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-bottom:1px solid var(--line); list-style:none; margin:0; padding:0}
+.bsteps li{padding:.9rem 1rem; font-weight:700; color:var(--muted); display:flex; gap:.6rem; align-items:center; font-size:.92rem}
+.bsteps li b{width:1.8rem; height:1.8rem; border-radius:50%; border:2px solid currentColor; display:grid; place-items:center; font-size:.85rem; flex:none}
+.bsteps li.on{color:var(--leaf); background:var(--surface)}
+.bsteps li.done{color:var(--leaf)}
+.bsteps li.done b{background:var(--leaf); color:var(--surface); border-color:var(--leaf)}
+@media (max-width:600px){ .bsteps li:not(.on) span{display:none} }
+.bpane{padding:1.5rem}
+.cal-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2.2rem}
+@media (max-width:820px){ .cal-grid{grid-template-columns:minmax(0,1fr)} }
+.month{display:flex; justify-content:space-between; align-items:center; margin-bottom:.8rem}
+.month h3{font-size:1.35rem}
+.month button{border:1px solid var(--line); background:var(--surface); color:var(--ink); width:2.3rem; height:2.3rem; border-radius:50%; padding:0; justify-content:center; font-size:1.1rem}
+.month button:disabled{opacity:.35; cursor:default}
+.days{display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; text-align:center}
+.dow{font-size:.7rem; font-weight:700; letter-spacing:.08em; color:var(--muted); padding:.3rem 0}
+.day{aspect-ratio:1; border-radius:10px; border:1.5px solid transparent; background:transparent; color:var(--muted); font:600 .95rem var(--body); padding:0; display:grid; place-items:center; font-variant-numeric:tabular-nums; opacity:.5; cursor:default}
+.day.open{background:var(--surface); color:var(--ink); border-color:var(--line); cursor:pointer; opacity:1}
+.day.open:hover{border-color:var(--leaf)}
+.day[aria-pressed="true"]{background:var(--leaf); color:var(--surface); border-color:var(--leaf)}
+.tz{font-size:.8rem; color:var(--muted); margin:.7rem 0 0}
+.bh{font-size:.95rem; font-weight:700; margin:0 0 .6rem}
+.slot-list{display:grid; grid-template-columns:repeat(auto-fill,minmax(104px,1fr)); gap:.5rem}
+.pick{border:1.5px solid var(--line); background:var(--surface); color:var(--ink); border-radius:10px; padding:.55rem .4rem; font:600 .92rem var(--body); justify-content:center; font-variant-numeric:tabular-nums}
+.pick:hover{border-color:var(--leaf)}
+.pick[aria-pressed="true"]{background:var(--leaf); border-color:var(--leaf); color:var(--surface)}
+.pick:disabled{text-decoration:line-through; opacity:.45; cursor:default; border-color:var(--line)}
+.len{display:flex; gap:.5rem; margin-bottom:1.2rem}
+.len .pick{flex:1}
+.fields{display:grid; gap:.8rem}
+.fields label{display:grid; gap:.3rem; font-weight:600; font-size:.9rem}
+.fields select,.fields textarea{font:inherit; color:var(--ink); background:var(--surface); border:1.5px solid var(--line); border-radius:10px; padding:.55rem .65rem; width:100%}
+.bfoot{display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; border-top:1px solid var(--line); padding:1rem 1.5rem; background:var(--surface)}
+.summary{font-size:.95rem; color:var(--muted)}
+.summary b{color:var(--ink)}
+.bfoot .acts{display:flex; gap:.6rem; flex-wrap:wrap}
+.btn:disabled{opacity:.45; cursor:not-allowed}
+.pay-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2rem}
+@media (max-width:820px){ .pay-grid{grid-template-columns:minmax(0,1fr)} }
+.recap{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:1.2rem; display:grid; gap:.5rem}
+.recap div{display:flex; justify-content:space-between; gap:1rem; font-size:.95rem}
+.recap span{color:var(--muted)}
+.recap .total{border-top:1px solid var(--line); padding-top:.6rem; font-weight:700; font-size:1.05rem}
+.check{display:flex; gap:.6rem; align-items:flex-start; font-weight:600; font-size:.93rem; margin-top:1rem}
+.check input{margin-top:.25rem; accent-color:var(--leaf)}
+.payph{border:1.5px dashed var(--line); border-radius:14px; padding:1.2rem; color:var(--muted); display:grid; gap:.6rem; font-size:.92rem}
+.fake{height:2.7rem; border-radius:8px; background:var(--surface); border:1px solid var(--line); display:flex; align-items:center; padding:0 .8rem; font-size:.9rem}
+.fake-row{display:grid; grid-template-columns:1fr 1fr; gap:.6rem}
+.done-pane{text-align:center; max-width:34em; margin:0 auto; padding-block:1rem}
+.done-pane h3{font-size:2rem; margin:.8rem 0 .4rem}
+.done-pane p{color:var(--muted)}
+footer{border-top:1px solid var(--line); font-size:.85rem; color:var(--muted)}
+footer .wrap{padding-block:1.6rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem}
+</style>
+
+</head>
+<body>
+<div class="shell" id="shell">
+<main>
+  <div class="strip"><div class="wrap"><span><b>Coming soon, insha'Allah.</b> Courses, prices and booking open shortly. This is an early preview.</span></div></div>
+
+  <header><div class="wrap">
+    <a class="brand" href="#top" id="top">
+      <svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44V22" stroke="var(--leaf)" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="17" r="11" fill="var(--leaf)"/><circle cx="19" cy="15" r="2.2" fill="var(--gold)"/><circle cx="28" cy="20" r="2.2" fill="var(--gold)"/></svg>
+      <span data-site></span>
+    </a>
+    <nav><a href="#path">The path</a><a href="#letter">His letter</a><a href="#questions">Questions</a><a class="btn btn-solid" href="#book" style="color:var(--surface);padding:.45rem 1rem">Book a session</a></nav>
+  </div></header>
+
+  <section class="hero"><div class="wrap">
+    <div class="inner">
+      <p class="ayah" lang="ar">أَلَمْ تَرَ كَيْفَ ضَرَبَ ٱللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِى ٱلسَّمَآءِ</p>
+      <p class="ayah-tr">"Have you not seen how Allah sets forth a parable? A good word is like a good tree, whose root is firm and whose branches are in the sky."<cite>Surah Ibrahim 14:24</cite></p>
+      <p class="eyebrow" style="color:var(--ayahInk);margin:0 0 .6rem">Islamic parenting courses and 1-on-1 guidance</p>
+      <h1>Raising pious children, from before they are born until they leave home</h1>
+      <p class="lead"><span data-imam></span> has spent 25 years raising his own children, counseling parents and listening to youth in Canada, the US and the UK. Six courses walk you through each stage.</p>
+      <div class="cta"><a class="btn btn-solid" href="#path">Start the path</a><a class="btn btn-ghost" href="#book">Book time with the imam</a></div>
+    </div>
+  </div><span class="credit">Photo: Basile Morin, CC BY-SA 4.0</span></section>
+
+  <section class="letter" id="letter"><div class="wrap">
+    <div class="side">
+      <span class="eyebrow">In his own words</span>
+      <h2>Why this, and why now</h2>
+      <p>A letter from <span data-imam></span>, community imam, leader and counselor.</p>
+    </div>
+    <div class="body" id="letterBody"></div>
+  </div></section>
+
+  <section class="path" id="path"><div class="wrap">
+    <div class="path-head">
+      <span class="eyebrow">The courses</span>
+      <h2>Six stages, one path</h2>
+      <p>Each stage is a course of short videos. Every course includes one 1-on-1 session with the imam<span class="idea">idea to discuss</span> and the option to send him your questions.</p>
+    </div>
+    <ol class="stages" id="stages"></ol>
+  </div></section>
+
+  <section class="qs" id="questions"><div class="wrap">
+    <span class="eyebrow">Questions he has received over the years</span>
+    <h2>You are not the only one asking</h2>
+    <p class="sub">General answers will be posted here. For your own child, <a href="#book" style="color:var(--gold)">book a 1-on-1 session</a> with the imam.</p>
+    <ul id="qlist"></ul>
+  </div></section>
+
+  <section class="book" id="book"><div class="wrap">
+    <span class="eyebrow">Speak with the imam</span>
+    <h2>Take a course, or book time with the imam</h2>
+    <p class="sub">Some parents want the full stage. Some need to talk about one child, now. Both lead to the same place: a conversation with <span data-imam></span>.</p>
+
+    <div class="options">
+      <div class="opt main">
+        <span class="eyebrow">Take a course</span>
+        <h3>The course for your stage</h3>
+        <ul>
+          <li>Short video lessons built on his outline</li>
+          <li>One 1-on-1 session with the imam included <span class="idea">idea to discuss</span></li>
+          <li>Send him questions about your own child</li>
+        </ul>
+        <div class="big">$__ <small>per course</small></div>
+        <a class="btn btn-solid" href="#path">See the six courses</a>
+      </div>
+      <div class="opt">
+        <span class="eyebrow">Book a 1-on-1 session</span>
+        <h3>Time with the imam</h3>
+        <ul>
+          <li>A private video call about your child</li>
+          <li>30 or 60 minutes, at a time that suits you</li>
+          <li>Pay when you book; no course needed</li>
+        </ul>
+        <div class="big">$__ <small>per session</small></div>
+        <a class="btn btn-ghost" href="#booker">Choose a time</a>
+      </div>
+    </div>
+
+    <div class="booker" id="booker">
+      <ol class="bsteps" id="bsteps">
+        <li data-s="1" class="on"><b>1</b><span>Choose a time</span></li>
+        <li data-s="2"><b>2</b><span>Pay</span></li>
+        <li data-s="3"><b>3</b><span>Speak with the imam</span></li>
+      </ol>
+
+      <div class="bpane" id="p1">
+        <div class="cal-grid">
+          <div>
+            <div class="month"><button type="button" id="prevM" aria-label="Previous month">&#8249;</button><h3 id="mname"></h3><button type="button" id="nextM" aria-label="Next month">&#8250;</button></div>
+            <div class="days" id="days"></div>
+            <p class="tz">Times are Eastern Time (Toronto). Open days are shown in white.</p>
+          </div>
+          <div>
+            <p class="bh" id="slotHead">Pick a day</p>
+            <div class="slot-list" id="slots"></div>
+            <p class="bh" style="margin-top:1.4rem">Session length</p>
+            <div class="len" id="len">
+              <button type="button" class="pick" data-len="30" aria-pressed="false">30 min</button>
+              <button type="button" class="pick" data-len="60" aria-pressed="true">60 min</button>
+            </div>
+            <div class="fields">
+              <label for="b-age">Your child's age
+                <select id="b-age"><option>Not married yet</option><option>Expecting</option><option>Newborn to 5</option><option selected>5 to 10</option><option>11 to 14</option><option>15 to 19</option><option>More than one child</option></select></label>
+              <label for="b-note">What would you like to talk about? (optional)
+                <textarea id="b-note" rows="3" placeholder="My son is 8. He has started talking back and does not want to pray with us."></textarea></label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bpane" id="p2" hidden>
+        <div class="pay-grid">
+          <div>
+            <p class="bh">Your session</p>
+            <div class="recap" id="recap"></div>
+            <label class="check" for="b-incl"><input type="checkbox" id="b-incl"> I am enrolled in a course. Use my included session.</label>
+          </div>
+          <div>
+            <p class="bh">Payment</p>
+            <div class="payph">
+              <div class="fake">Card number</div>
+              <div class="fake-row"><div class="fake">MM / YY</div><div class="fake">CVC</div></div>
+              <div class="fake">Name on card</div>
+              <span>Secure card payment, Apple Pay and Google Pay are coming soon.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bpane" id="p3" hidden>
+        <div class="done-pane">
+          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="var(--leaf)"/><path d="M19 33l9 9 17-19" fill="none" stroke="var(--surface)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Booked, insha'Allah</h3>
+          <p id="doneText"></p>
+          <p>A video call link goes to your email. You can send the imam a note before the session so he knows your child's situation.</p>
+        </div>
+      </div>
+
+      <div class="bfoot">
+        <span class="summary" id="sum">Pick a day and a time.</span>
+        <div class="acts">
+          <button type="button" class="btn btn-ghost" id="back" hidden>Back</button>
+          <button type="button" class="btn btn-solid" id="next" disabled>Continue to payment</button>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <footer><div class="wrap"><span data-site></span><span>Preview. Names, prices and answers are coming soon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Leafy_tree_in_green_paddy_fields.jpg">Basile Morin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></div></footer>
+</main>
+
+</div>
+
+<script>
+// Shared content for the three mockups. Wording follows SOURCE.md.
+// Only edits: spelling fixes, the neutral narration line (Abdullah's call 11-26),
+// and the suggested 11-14 / 15-19 topics (marked suggested, for the imam to review).
+window.RPC = {
+  site: "Raising Pious Children",
+  imam: "[Imam's name]",
+  courses: [
+    {
+      id: "spouse", short: "Before marriage", ages: "Before marriage", icon: 0,
+      title: "Want Pious Children: Choose the Right Spouse",
+      groups: [{ items: [
+        "Many people who look to get married do not consider what type of father or mother they want to find for themselves.",
+        "The well-known narration of the father who complained about his son not obeying him. The son said that his father never chose a good mother for him.",
+        "What should you want to see in a potential spouse to know that they will be a good parent?",
+        "What should you not want to see in a potential spouse that may impact your children negatively?"
+      ]}]
+    },
+    {
+      id: "pregnancy", short: "Expecting", ages: "During pregnancy", icon: 1,
+      title: "During Pregnancy",
+      groups: [{ items: [
+        "Mother should not be stressed",
+        "Surrounded by a good environment",
+        "Listening to appropriate things"
+      ]}]
+    },
+    {
+      id: "0-5", short: "Newborn to 5", ages: "Newborn to 5 years", icon: 2,
+      title: "Parenting from Newborn to 5 Years of Age",
+      groups: [{ items: [
+        "Let them see good people; let them see pious people who will make dua' for them",
+        "Let them hear good things; let their ears be accustomed to hearing good words, not arguments, raised voices, heated discussions",
+        { t: "Exemplify the best of actions and words:", sub: [
+          "Let them hear their parents reciting Quran",
+          "Let them see their parents giving/donating/helping others",
+          "Let them hear their parents making dua'",
+          "Let them hear the cordial speech (Jazak Allah khayran, Masha Allah, Alhamdulillah, etc.)",
+          "Let them see parents praying, studying deen",
+          "Let them hear parents talking to each other in a dignified and normal way"
+        ]},
+        "Spend time as a family doing things together (skating together; establish a weekly family outing: skating, going to the park, picnic, etc.)",
+        "Read to them at night stories of Prophets, stories with morals",
+        "Listen to stories in the car when going places",
+        "Make dua's with them at the sunnah times for making dua's: before and after eating, going to the bathroom, at night time before sleeping, upon waking from sleep, leaving the house, going on a journey",
+        "Start taking them to mosque (boys); girls can pray with mom at home (get them their own mat)"
+      ]}]
+    },
+    {
+      id: "5-10", short: "5 to 10", ages: "5 to 10 years", icon: 3,
+      title: "Parenting from 5 Years of Age to 10 Years of Age",
+      groups: [
+        { items: [
+          "Pick the right school for them; perhaps the best school is the one with the least harm to them",
+          "Should you choose homeschooling, Muslim school, private non-Muslim school, public school?",
+          "How to choose the best schools? What are the indications that the school will be the right fit?",
+          "Stay in contact with the school, get active within the school by joining the PTA or establish one"
+        ]},
+        { h: "Things to ask and observe when your child starts going to school", items: [
+          "Ask your child what he/she is learning",
+          "Who are their friends and their parents?",
+          "Are there any changes in the way your child speaks, responds, acts?",
+          "Do they start asking for things that they never had any interest in prior? How to balance this?",
+          "Are they becoming more reserved when speaking with you or when you try to speak with them?"
+        ]},
+        { h: "Things to continue to do or start to do with them", items: [
+          "Continue making dua's with them at the sunnah times (eating, prior to bed...)",
+          "Take them to mosque more often",
+          "Teaching them how to read Quran (how to choose the best place, the best teachers, etc.)",
+          "Teaching skills and making them active (skating, swimming, sports, etc.)",
+          "How much activity is good for them and how much is too much?",
+          "Should they start a Hifz program?",
+          "More independence and giving them responsibilities at home",
+          "Volunteering at this age, where and how often",
+          "Learning the faith (Salat, fasting); who should you choose; online or on the ground?"
+        ]}
+      ]
+    },
+    {
+      id: "11-14", short: "11 to 14", ages: "11 to 14 years", icon: 4, suggested: true,
+      title: "Parenting from 11 Years of Age to 14 Years of Age",
+      groups: [{ items: [
+        "Reaching puberty: talking about it before it comes, and what becomes obligatory",
+        "Salah becomes their own: moving from reminders to ownership",
+        "Phones, social media and games: when, how much, and the rules at home",
+        "Friends and belonging: the pull of the group at school",
+        "Keeping the door open so they keep talking to you",
+        "Fasting the full month of Ramadan",
+        "Finding good mentors and youth programs at the mosque"
+      ]}]
+    },
+    {
+      id: "15-19", short: "15 to 19", ages: "15 to 19 years", icon: 5, suggested: true,
+      title: "Parenting from 15 Years of Age to 19 Years of Age",
+      groups: [{ items: [
+        "From parent to mentor: changing your role as they grow",
+        "University, career and choosing a path without forcing it",
+        "Questions and doubts about faith: listening first, then answering",
+        "Friendships and the opposite gender",
+        "Independence: money, driving, part-time work",
+        "Leaving home for university",
+        "Getting ready for marriage, and the circle starts again"
+      ]}]
+    }
+  ],
+  // theme + suggested course link for each question (links are suggestions)
+  themes: [
+    { id: "listen", name: "Listening and respect" },
+    { id: "faith", name: "Prayer and Quran" },
+    { id: "school", name: "School" },
+    { id: "friends", name: "Friends and neighbourhood" },
+    { id: "nature", name: "Temperament" },
+    { id: "parents", name: "Between the parents" },
+    { id: "home", name: "Home and discipline" },
+    { id: "future", name: "Their future" }
+  ],
+  questions: [
+    ["Child is not listening to me", "listen", "0-5"],
+    ["Aggressive child", "nature", "0-5"],
+    ["Doesn't listen to us", "listen", "5-10"],
+    ["Does not want to pray", "faith", "5-10"],
+    ["Does not want to read Quran", "faith", "5-10"],
+    ["Doesn't talk to us about what's happening in school", "school", "5-10"],
+    ["How much punishment is appropriate?", "home", "5-10"],
+    ["Older child is not listening to us", "listen", "11-14"],
+    ["Child talks back to us", "listen", "11-14"],
+    ["Child gets in trouble in school a lot", "school", "5-10"],
+    ["Doesn't want to go to school", "school", "5-10"],
+    ["Doesn't like to eat what we cook", "home", "0-5"],
+    ["Child is stubborn", "listen", "0-5"],
+    ["My spouse is not on the same page as me in raising children", "parents", "spouse"],
+    ["I'm overburdened, no help in the house with the children", "home", "0-5"],
+    ["Children's friends are really terrible", "friends", "5-10"],
+    ["Neighbourhood kids are not good, they swear...", "friends", "5-10"],
+    ["Child does not want to do anything active", "nature", "5-10"],
+    ["Child is scared to take risks", "nature", "5-10"],
+    ["Not achieving in school", "school", "5-10"],
+    ["Spouse punishes children too much", "parents", "0-5"],
+    ["Spouse yells at the children too much", "parents", "0-5"],
+    ["Spouse calls children really bad names", "parents", "0-5"],
+    ["Spouse threatens children a lot", "parents", "0-5"],
+    ["Child is too shy", "nature", "5-10"],
+    ["Child is too friendly with everyone, including strangers", "nature", "0-5"],
+    ["I find myself getting really frustrated with my children", "home", "0-5"],
+    ["Forcing them into a career direction even if they are hesitating in it", "future", "15-19"]
+  ],
+  letter: [
+    "What is the need for a website, and what is the need for courses on parenting?",
+    "For the last 25 years, I have been parenting my own children, raising my own children. At the same time I have been helping the community as a community imam, a community leader and a counselor, in our community and in other communities I travel to, and teaching online.",
+    "One focus I found myself drawn to, through questions and answers and through the people who came to me, is raising children. It came through answering questions and counseling parents who came to ask me about their children. It came through youth counseling as well: youth of different ages, from different backgrounds, from homes with different Islamic awareness, consciousness and practice.",
+    "Answering their questions has given me a lot of insight into what to do and what not to do as parents. This is especially true in the context of growing up, living and raising children in the Western world: Canada, the United States, the UK and so forth. These places are unique in and of themselves, because of the environment that surrounds us and the different parts of society that reach our children.",
+    "Many parents, religious parents, see society creeping into their children's lives. They see the dunya and they want to know how to balance it. What should we do? How should we raise our kids so that they end up knowing Allah and knowing His Messenger ﷺ? How do they balance their faith with living in society and working towards success in society, while also working for success in the akhirah? How do you train them? What should you do? What are the pitfalls, and what are the successes?",
+    "No parent parents exactly the same, because no child is exactly the same. We may categorize children into different types. We may categorize different types of parenting: the parachute parent, the general or the military general type of parent. Intelligent, academic people in the fields of children and psychology have offered all types of categories.",
+    "What I want to do is teach from my experience. I want to teach from what I have gained over the last 25 years of meeting and talking to people, and from my own self: the things I failed at, the things I was successful in, the things I saw people succeed in, the things they failed at, the different types of children and the different personalities.",
+    "Then I want to offer some courses to start the discussion, and have Q&A and feedback directly with parents to address what they specifically want to address, based on the structured program and courses we will be offering, insha'Allah ta'ala."
+  ]
+};
+</script>
+<script>
+(function(){
+  var D = window.RPC;
+  document.querySelectorAll('[data-site]').forEach(function(e){ e.textContent = D.site; });
+  document.querySelectorAll('[data-imam]').forEach(function(e){ e.textContent = D.imam; });
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  // letter: first 3 paragraphs visible, rest behind "Read the full letter"
+  var L = D.letter, lb = document.getElementById('letterBody');
+  var html = L.slice(0,3).map(function(p){ return '<p>'+esc(p)+'</p>'; }).join('');
+  html += '<details><summary>Read the full letter</summary>' + L.slice(3).map(function(p){ return '<p>'+esc(p)+'</p>'; }).join('') + '<p class="sig">' + esc(D.imam) + '</p></details>';
+  lb.innerHTML = html;
+
+  // growth icons, 0 = seed ... 5 = tree with fruit
+  var G = 'var(--leaf)', Au = 'var(--gold)';
+  var icons = [
+    '<path d="M6 40h36" stroke="var(--line)" stroke-width="2"/><ellipse cx="24" cy="36" rx="5" ry="3.4" fill="'+Au+'"/>',
+    '<path d="M6 40h36" stroke="var(--line)" stroke-width="2"/><ellipse cx="24" cy="38" rx="4.5" ry="3" fill="'+Au+'"/><path d="M24 36v-8" stroke="'+G+'" stroke-width="2.4" stroke-linecap="round"/><path d="M24 30c-4 0-6-2-6-5 4 0 6 2 6 5z" fill="'+G+'"/>',
+    '<path d="M6 40h36" stroke="var(--line)" stroke-width="2"/><path d="M24 40V20" stroke="'+G+'" stroke-width="2.6" stroke-linecap="round"/><path d="M24 30c-6 0-9-3-9-7 6 0 9 3 9 7zM24 25c6 0 9-3 9-7-6 0-9 3-9 7z" fill="'+G+'"/>',
+    '<path d="M6 40h36" stroke="var(--line)" stroke-width="2"/><path d="M24 40V12" stroke="'+G+'" stroke-width="2.8" stroke-linecap="round"/><path d="M24 34c-7 0-10-3-10-7 7 0 10 3 10 7zM24 28c7 0 10-3 10-7-7 0-10 3-10 7zM24 21c-6 0-8-3-8-6 6 0 8 3 8 6zM24 16c5 0 7-3 7-6-5 0-7 3-7 6z" fill="'+G+'"/>',
+    '<path d="M6 42h36" stroke="var(--line)" stroke-width="2"/><path d="M24 42V24" stroke="var(--deep)" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="18" r="12" fill="'+G+'"/><circle cx="15" cy="23" r="7" fill="'+G+'" opacity=".85"/><circle cx="33" cy="23" r="7" fill="'+G+'" opacity=".85"/>',
+    '<path d="M6 42h36" stroke="var(--line)" stroke-width="2"/><path d="M24 42V24" stroke="var(--deep)" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="17" r="13" fill="'+G+'"/><circle cx="14" cy="23" r="8" fill="'+G+'" opacity=".85"/><circle cx="34" cy="23" r="8" fill="'+G+'" opacity=".85"/><circle cx="19" cy="14" r="2.4" fill="'+Au+'"/><circle cx="29" cy="20" r="2.4" fill="'+Au+'"/><circle cx="14" cy="24" r="2.2" fill="'+Au+'"/><circle cx="34" cy="25" r="2.2" fill="'+Au+'"/>'
+  ];
+  function item(x){
+    if (typeof x === 'string') return '<li>'+esc(x)+'</li>';
+    return '<li>'+esc(x.t)+'<ul>'+x.sub.map(function(s){ return '<li>'+esc(s)+'</li>'; }).join('')+'</ul></li>';
+  }
+  function count(c){ var n=0; c.groups.forEach(function(g){ g.items.forEach(function(x){ n += (typeof x==='string') ? 1 : 1; }); }); return n; }
+  document.getElementById('stages').innerHTML = D.courses.map(function(c){
+    var body = c.groups.map(function(g){ return (g.h ? '<h4>'+esc(g.h)+'</h4>' : '') + '<ul>'+g.items.map(item).join('')+'</ul>'; }).join('');
+    return '<li class="stage'+(c.suggested?' sugg':'')+'" id="s-'+c.id+'">'
+      + '<div class="node"><svg viewBox="0 0 48 48" aria-hidden="true">'+icons[c.icon]+'</svg></div>'
+      + '<article class="card"><span class="when">'+esc(c.ages)+'</span>'
+      + '<h3>'+esc(c.title)+(c.suggested?' <span class="tag">Suggested topics, for the imam to review</span>':'')+'</h3>'
+      + body
+      + '<div class="buy"><span class="meta"><span class="price">$__</span>'+count(c)+' video lessons · One 1-on-1 session included · Message the imam</span>'
+      + '<button type="button" class="btn btn-solid">Enroll in this course</button></div>'
+      + '</article></li>';
+  }).join('');
+
+  document.getElementById('qlist').innerHTML = D.questions.map(function(q){
+    return '<li>'+esc(q[0])+'<span class="soon">General answer coming, insha\'Allah</span></li>';
+  }).join('');
+
+  // booker: choose a time, pay, speak with the imam (mockup, nothing is saved or charged)
+  (function(){
+    var $ = function(id){ return document.getElementById(id); };
+    var MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    var DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+    var DOWL = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    var today = new Date(); today.setHours(0,0,0,0);
+    var minView = new Date(today.getFullYear(), today.getMonth(), 1);
+    var maxView = new Date(today.getFullYear(), today.getMonth() + 2, 1);
+    var view = new Date(minView);
+    var sel = { day:null, time:null, len:60, step:1 };
+    function same(a,b){ return a && b && a.getTime() === b.getTime(); }
+    function isOpen(d){ var w = d.getDay(); return d > today && (w === 1 || w === 3 || w === 4 || w === 6) && (d - today) < 864e5 * 80; }
+    function slotsFor(d){
+      var base = d.getDay() === 6 ? ['10:00 AM','11:00 AM','12:00 PM','2:00 PM','3:00 PM'] : ['7:00 PM','7:45 PM','8:30 PM','9:15 PM'];
+      return base.map(function(t,i){ return { t:t, taken:(d.getDate() + i) % 3 === 0 }; });
+    }
+    function fmt(d){ return DOWL[d.getDay()] + ', ' + MON[d.getMonth()] + ' ' + d.getDate(); }
+    function incl(){ return $('b-incl').checked; }
+    function price(){ return incl() ? '$0, included with your course' : '$__'; }
+
+    function renderCal(){
+      $('mname').textContent = MON[view.getMonth()] + ' ' + view.getFullYear();
+      $('prevM').disabled = view <= minView; $('nextM').disabled = view >= maxView;
+      var y = view.getFullYear(), m = view.getMonth(), n = new Date(y, m + 1, 0).getDate();
+      var h = DOW.map(function(d){ return '<span class="dow">' + d + '</span>'; }).join('');
+      for (var i = 0; i < view.getDay(); i++) h += '<span></span>';
+      for (var d = 1; d <= n; d++){
+        var dt = new Date(y, m, d), open = isOpen(dt);
+        h += '<button type="button" class="day' + (open ? ' open' : '') + '"' + (open ? '' : ' disabled') + ' data-d="' + d + '" aria-pressed="' + same(dt, sel.day) + '" aria-label="' + fmt(dt) + (open ? '' : ', not available') + '">' + d + '</button>';
+      }
+      $('days').innerHTML = h;
+    }
+    function renderSlots(){
+      if (!sel.day){ $('slotHead').textContent = 'Pick a day'; $('slots').innerHTML = ''; return; }
+      $('slotHead').textContent = 'Open times on ' + fmt(sel.day);
+      $('slots').innerHTML = slotsFor(sel.day).map(function(s){
+        return '<button type="button" class="pick" data-t="' + s.t + '"' + (s.taken ? ' disabled aria-label="' + s.t + ', taken"' : '') + ' aria-pressed="' + (sel.time === s.t) + '">' + s.t + '</button>';
+      }).join('');
+    }
+    function renderRecap(){
+      var rows = [['Date', fmt(sel.day)], ['Time', sel.time + ' ET'], ['Length', sel.len + ' minutes'], ['With', esc(D.imam)], ['About', $('b-age').value]];
+      $('recap').innerHTML = rows.map(function(r){ return '<div><span>' + r[0] + '</span><b>' + r[1] + '</b></div>'; }).join('')
+        + '<div class="total"><span>Total</span><b>' + price() + '</b></div>';
+    }
+    function renderFoot(){
+      var next = $('next'), back = $('back'), sum = $('sum');
+      if (sel.step === 1){
+        next.disabled = !(sel.day && sel.time); next.textContent = 'Continue to payment'; back.hidden = true;
+        sum.innerHTML = (sel.day && sel.time) ? '<b>' + fmt(sel.day) + ', ' + sel.time + ' ET</b> · ' + sel.len + ' min · $__' : 'Pick a day and a time.';
+      } else if (sel.step === 2){
+        next.disabled = false; back.hidden = false; next.textContent = incl() ? 'Confirm booking' : 'Pay $__ and book';
+        sum.innerHTML = 'Total: <b>' + price() + '</b>';
+      } else {
+        next.disabled = false; back.hidden = true; next.textContent = 'Book another session';
+        sum.textContent = 'Preview: booking opens soon. Nothing was booked or charged.';
+      }
+    }
+    function go(s){
+      sel.step = s;
+      [1,2,3].forEach(function(k){ $('p' + k).hidden = k !== s; });
+      document.querySelectorAll('#bsteps li').forEach(function(li){ var k = +li.dataset.s; li.className = k === s ? 'on' : (k < s ? 'done' : ''); });
+      if (s === 2) renderRecap();
+      if (s === 3) $('doneText').textContent = fmt(sel.day) + ' at ' + sel.time + ' ET, ' + sel.len + ' minutes with ' + D.imam + '.';
+      renderFoot();
+    }
+    $('days').addEventListener('click', function(e){
+      var b = e.target.closest('.day.open'); if (!b) return;
+      sel.day = new Date(view.getFullYear(), view.getMonth(), +b.dataset.d); sel.time = null;
+      renderCal(); renderSlots(); renderFoot();
+    });
+    $('slots').addEventListener('click', function(e){
+      var b = e.target.closest('.pick'); if (!b || b.disabled) return;
+      sel.time = b.dataset.t; renderSlots(); renderFoot();
+    });
+    $('len').addEventListener('click', function(e){
+      var b = e.target.closest('.pick'); if (!b) return;
+      sel.len = +b.dataset.len;
+      $('len').querySelectorAll('.pick').forEach(function(x){ x.setAttribute('aria-pressed', x === b); });
+      renderFoot();
+    });
+    $('prevM').addEventListener('click', function(){ view = new Date(view.getFullYear(), view.getMonth() - 1, 1); renderCal(); });
+    $('nextM').addEventListener('click', function(){ view = new Date(view.getFullYear(), view.getMonth() + 1, 1); renderCal(); });
+    $('b-incl').addEventListener('change', function(){ renderRecap(); renderFoot(); });
+    $('back').addEventListener('click', function(){ go(1); });
+    $('next').addEventListener('click', function(){
+      if (sel.step === 1) go(2);
+      else if (sel.step === 2) go(3);
+      else { sel.time = null; $('b-incl').checked = false; renderSlots(); go(1); }
+    });
+    // open on the first available day so the calendar shows real times
+    for (var k = 1; k < 60; k++){
+      var c = new Date(today.getFullYear(), today.getMonth(), today.getDate() + k);
+      if (isOpen(c)){ sel.day = c; view = new Date(c.getFullYear(), c.getMonth(), 1); break; }
+    }
+    renderCal(); renderSlots(); renderFoot();
+  })();
+
+  document.querySelectorAll('.buy button').forEach(function(b){ b.addEventListener('click', function(){ b.textContent = "Enrollment opens soon, insha'Allah"; }); });
+})();
+</script>
+
+</body>
+</html>
